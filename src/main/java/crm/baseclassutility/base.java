@@ -1,0 +1,46 @@
+package crm.baseclassutility;
+
+import org.testng.annotations.AfterClass;
+import org.testng.annotations.AfterMethod;
+import org.testng.annotations.AfterSuite;
+import org.testng.annotations.BeforeClass;
+import org.testng.annotations.BeforeMethod;
+import org.testng.annotations.BeforeSuite;
+
+import crm.fileutility.FileUtility;
+
+public class base {
+	public FileUtility fLib = new FileUtility();
+	
+	@BeforeSuite
+	public void configBS()
+	{
+		
+	}
+
+	@AfterSuite
+	public void configAS()
+	{
+		
+	}
+	@BeforeClass
+	public void configBC()
+	{
+		
+	}
+	@AfterClass
+	public void configAC()
+	{
+		
+	}
+	@BeforeMethod
+	public void configBM()
+	{
+		
+	}
+	@AfterMethod()
+	public void configAM()
+	{
+		
+	}
+}
